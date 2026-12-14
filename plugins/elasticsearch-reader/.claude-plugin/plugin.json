@@ -1,0 +1,12 @@
+{
+  "name": "elasticsearch-reader",
+  "version": "0.1.0",
+  "description": "Read-only MCP access to preconfigured Elasticsearch clusters, with a hook that blocks direct access from shell commands",
+  "author": {
+    "name": "Ivan Bulanov",
+    "url": "https://github.com/ivanbulanov"
+  },
+  "repository": "https://github.com/ivanbulanov/ivanbulanov-plugins",
+  "license": "MIT",
+  "keywords": ["elasticsearch", "opensearch", "read-only", "mcp", "debugging"]
+}

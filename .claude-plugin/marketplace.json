@@ -44,6 +44,19 @@
       "category": "productivity",
       "homepage": "https://github.com/ivanbulanov/ivanbulanov-plugins/tree/master/plugins/atlassian-cloud",
       "keywords": ["jira", "confluence", "atlassian", "oauth2", "cloud", "markdown", "mermaid", "publishing"]
+    },
+    {
+      "name": "elasticsearch-reader",
+      "description": "Read-only MCP access to preconfigured Elasticsearch clusters, with a hook that blocks direct access from shell commands",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ivan Bulanov",
+        "url": "https://github.com/ivanbulanov"
+      },
+      "source": "./plugins/elasticsearch-reader",
+      "category": "productivity",
+      "homepage": "https://github.com/ivanbulanov/ivanbulanov-plugins/tree/master/plugins/elasticsearch-reader",
+      "keywords": ["elasticsearch", "opensearch", "read-only", "mcp", "debugging"]
     }
   ]
 }

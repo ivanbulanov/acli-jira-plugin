@@ -1,0 +1,14 @@
+{
+  "clusters": {
+    "staging": {
+      "description": "Staging search cluster",
+      "url": "https://search.staging.example.com",
+      "tunnel": {
+        "host": "127.0.0.1",
+        "port": 9243,
+        "command": "ssh -N -L 9243:search.staging.example.com:443 bastion.example.com"
+      }
+    }
+  },
+  "blockedPatterns": ["\\$\\{?ELASTICSEARCH_URL"]
+}

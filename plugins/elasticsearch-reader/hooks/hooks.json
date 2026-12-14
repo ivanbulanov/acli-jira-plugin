@@ -1,0 +1,17 @@
+{
+  "description": "Blocks direct access to the configured Elasticsearch clusters",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Monitor|WebFetch|mcp__claude-in-chrome__(navigate|javascript_tool|browser_batch)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/src/guard-hook.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

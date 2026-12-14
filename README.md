@@ -8,6 +8,7 @@ A collection of Claude Code plugins for productivity and integrations.
 |--------|-------------|----------|
 | [atlassian-cloud](./plugins/atlassian-cloud) | Jira and Confluence Cloud access via Go CLI with OAuth2, progressive disclosure, ADF-to-markdown conversion, and Markdown-to-Confluence publishing with locally rendered Mermaid diagrams | Productivity |
 | [redis-reader](./plugins/redis-reader) | Read-only Redis querying with command allowlisting, output size control, and cluster support | Productivity |
+| [elasticsearch-reader](./plugins/elasticsearch-reader) | Read-only MCP access to preconfigured Elasticsearch clusters, with a hook that blocks direct access from shell commands | Productivity |
 
 <details>
 <summary>Deprecated plugins</summary>
